@@ -1,0 +1,50 @@
+system:
+#  type: 'SUN-JUPITER'
+  mu: 9.53707e-4
+
+  secondary:
+    name:
+    mass:
+    radius:
+  l_star:
+
+numerical:
+  time_step: 0.001
+  tolerance: 1e-5
+  seed_density: 20
+  max_propagation_time: 10.0
+  periodic_orbit_precision: 1.5e-10
+  monodromy_symplecticity: 1e-5
+
+
+scenario:
+  jacobi: 1.5185 * 2
+  jacobi_base:
+
+projections:
+  custom_name:
+    libration_point: 'L1'
+    branch: 'unstable'
+    intersection: '1'
+    section: 'u2'
+
+  projection_2:
+    libration_point: 'L2'
+    branch: 'stable'
+    intersection: 1
+    section: 'u2'
+
+  projection_3:
+    libration_point: 'L1'
+    branch: 'unstable'
+    intersection: '1'
+    section: 'u3'
+
+  projection_4:
+    libration_point: 'L2'
+    branch: 'stable'
+    intersection: 1
+    section: 'u3'
+
+debug:
+  verbose: true
